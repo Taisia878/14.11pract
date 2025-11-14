@@ -24,6 +24,16 @@ public:
 		organization = org;
 		plaseOfResidence = r;
 	}
+	void Input()
+	{
+		cin >> numPas;
+		cin >> name;
+		cin >> surname;
+		cin >> series ;
+		cin >> data;
+		cin >> organization;
+		cin >> plaseOfResidence;
+	}
 	void SetnumPas(int num)
 	{
 		numPas = num;
@@ -132,8 +142,11 @@ public:
 int main()
 {
 	Passport obj1(37436782, "Kate", "Petova", 34, "10.02.99", "Ukraine","Odesa");
+	obj1.Input();
 	obj1.Print();
-
+	obj1.Input();
 	IntPassport obj2(37436782, "Kate", "Petova", 34, "10.02.99", "Ukraine", "Odesa" , "USA", 263);
+	obj2.Input();
 	obj2.Print();
+	obj2.Input();
 }
